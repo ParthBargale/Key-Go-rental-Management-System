@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KeyGo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <div class="overlay"></div>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <!-- Navbar -->
+<header>
+<div class="logo">
+  <img src="images/logo.jfif" alt="KeyGo Logo" class="logo-img">
+  <span>KeyGo</span>
+</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="vehicles.html">Vehicles</a>
+    <a href="details.html">Details</a>
+    <a href="about.html">About Us</a>
+     <a href="contact.html">Contact Us</a>
+  </nav>
+
+ <div class="contact">
+  <a href="tel:+919000000000" class="call-btn">
+    <i class="fas fa-phone-alt"></i> Call Us
+  </a>
+</div>
+
+
+  <!-- Hamburger Button -->
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</header>
+<div class="overlay"></div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1>Experience the road<br>like never before</h1>
+        <p>Rent. Ride. Repeat. <br>
+          Your Key to Hassle-Free Travel</p>
+          <a href="vehicles.html">
+        <button class="btn-view">🚗 View All Cars</button>
+          </a>
+      </div>
+
+     <div class="booking-form">
+  <h2>Book Your Car</h2>
+  <form action="connect1.php" method="POST">
+    <input type="hidden" name="access_key" value="aada718c-fc1c-491d-9bc3-15921f31fbff">
+
+    <label>Car Type</label>
+    <select id="car_type" name="car_type" required>
+      <option value="">-- Select Car Type --</option>
+      <option value="Luxury">Luxury</option>
+      <option value="Sports">Sports</option>
+      <option value="SUV">SUV</option>
+      <option value="Sedan">Sedan</option>
+      <option value="Pick Up">Pick Up</option>
+    </select>
+
+    <label>Car Name</label>
+    <select id="car_name" name="car_name" required>
+      <option value="">-- Select Car Name --</option>
+    </select>
+
+    <label>Place Of Rental</label>
+    <select name="rental_place" required>
+      <option value="Mumbai">Mumbai</option>
+      <option value="Pune">Pune</option>
+      <option value="Kolhapur">Kolhapur</option>
+    </select>
+
+    <label>Place Of Return</label>
+    <select name="return_place" required>
+      <option value="Dropping Point 1">Dropping Point 1</option>
+      <option value="Dropping Point 2">Dropping Point 2</option>
+      <option value="Dropping Point 3">Dropping Point 3</option>
+    </select>
+
+    <label>
+      Rental Date
+      <input type="date" name="rental_date" required>
+    </label>
+
+    <label>
+      Return Date
+      <input type="date" name="return_date" required>
+    </label>
+
+    <!-- Extra user info -->
+    <label>
+      Your Name
+      <input type="text" name="name" required>
+    </label>
+
+    <label>
+      Email
+      <input type="email" name="email" required>
+    </label>
+
+    <label>
+      Phone
+      <input type="tel" name="phone" required>
+    </label>
+
+    <!-- Optional redirect to thank you page -->
+    <!-- <input type="hidden" name="redirect" value="thankyou.html"> -->
+
+    <button class="btn-book" type="submit">Book Now</button>
+  </form>
+</div>
+
+    </div>
+  </section>
+   
+    <!-- Features Section -->
+    <section class="features">
+      <div class="feature">
+        <i class="fas fa-map-marker-alt"></i>
+        <h3>Availability</h3>
+        <p>Cars Ready When You Are
+          24/7 Booking, Zero Hassle</p>
+      </div>
+
+      <div class="feature">
+        <i class="fas fa-car"></i>
+        <h3>Comfort</h3>
+        <p>Ride in Pure Relaxation
+          Spacious, Clean, and Modern</p>
+      </div>
+
+      <div class="feature">
+        <i class="fas fa-wallet"></i>
+        <h3>Savings</h3>
+        <p>More Miles, Less Spend
+          Best Rates, No Hidden Fees</p>
+      </div>
+    </section>
+
+    <!-- Center Section --> 
+    <section class="center-block">
+      <div class="center-inner">
+        <div class="center-left">
+          <img src="images/car.jfif" alt="Feature image">
+        </div>
+
+        <div class="center-right">
+          <ol class="steps">
+            <li>
+              <span class="step-num">1</span>
+              <div class="step-content">
+                <h4>24 / 7 Availability</h4>
+                <p>Book your ride anytime, anywhere. We're ready when you are, day or night.</p>
+              </div>
+            </li>
+
+            <li>
+              <span class="step-num">2</span>
+              <div class="step-content">
+                <h4>Unmatched Comfort</h4>
+                <p>Spacious, clean, and modern cars designed for a smooth, stress-free drive.</p>
+              </div>
+            </li>
+
+            <li>
+              <span class="step-num">3</span>
+              <div class="step-content">
+                <h4>Affordable Rates</h4>
+                <p>Enjoy competitive prices with zero hidden fees — more miles, less spend.</p>
+              </div>
+            </li>
+
+            <li>
+              <span class="step-num">4</span>
+              <div class="step-content">
+                <h4>Easy Booking Process</h4>
+                <p>Quick online reservations so you can hit the road faster and smarter.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <!-- Cars Listing Section -->
+    <section class="cars-section">
+      <div class="cars-header">
+        <h2>Choose the car that <br>suits you</h2>
+        <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="cars-grid">
+       <div class="car-card" style="background-image: url('images/mercedes.jfif');">
+          <div class="car-info">
+            <h3>Mercedes</h3>
+            <span class="car-type">LUXURY</span>
+            <span class="car-price">₹15000 <small>per day</small></span>
+          </div>
+          <div class="car-features">
+            <span><i class="fas fa-cogs"></i> Automatic</span>
+            <span><i class="fas fa-gas-pump"></i> PB 95</span>
+            <span><i class="fas fa-snowflake"></i> Air Conditioner</span>
+          </div>
+          <a href="details.html?id=2">
+          <button class="btn-details">View Details</button></a>
+        </div>
+
+        <!-- Repeat Cards -->
+        <div class="car-card" style="background-image: url('images/polo.jfif');">
+          <div class="car-info">
+            <h3>Polo GT</h3>
+            <span class="car-type">SPORTS</span>
+            <span class="car-price">₹5000 <small>per day</small></span>
+          </div>
+          <div class="car-features">
+            <span><i class="fas fa-cogs"></i> No Automatic</span>
+            <span><i class="fas fa-gas-pump"></i> PB 95</span>
+            <span><i class="fas fa-snowflake"></i> Air Conditioner</span>
+          </div>
+          <button class="btn-details">View Details</button>
+        </div>
+
+       <div class="car-card" style="background-image: url('images/porsche.jfif');">
+          <div class="car-info">
+            <h3>FORD</h3>
+            <span class="car-type">SEDAN</span>
+            <span class="car-price">₹7000 <small>per day</small></span>
+          </div>
+          <div class="car-features">
+            <span><i class="fas fa-cogs"></i> Automatic</span>
+            <span><i class="fas fa-gas-pump"></i> PB 95</span>
+            <span><i class="fas fa-snowflake"></i> Air Conditioner</span>
+          </div>
+          <button class="btn-details">View Details</button>
+        </div>
+
+        <div class="car-card" style="background-image: url('images/bmw-m5.jfif');">
+          <div class="car-info">
+            <h3>BMW M5</h3>
+            <span class="car-type">SPORTS</span>
+            <span class="car-price">₹17000 <small>per day</small></span>
+          </div>
+          <div class="car-features">
+            <span><i class="fas fa-cogs"></i> Automatic</span>
+            <span><i class="fas fa-gas-pump"></i> PB 95</span>
+            <span><i class="fas fa-snowflake"></i> Air Conditioner</span>
+          </div>
+          <button class="btn-details">View Details</button>
+        </div>
+
+       <div class="car-card" style="background-image: url('images/g-wagon.jfif');">
+          <div class="car-info">
+            <h3>G Wagon</h3>
+            <span class="car-type">LUXURY</span>
+            <span class="car-price">₹12000 <small>per day</small></span>
+          </div>
+          <div class="car-features">
+            <span><i class="fas fa-cogs"></i> Automat</span>
+            <span><i class="fas fa-gas-pump"></i> PB 95</span>
+            <span><i class="fas fa-snowflake"></i> Air Conditioner</span>
+          </div>
+          <button class="btn-details">View Details</button>
+        </div>
+
+        <div class="car-card" style="background-image: url('images/sedan.jfif');">
+          <div class="car-info">
+            <h3>Toyota</h3>
+            <span class="car-type">SEDAN</span>
+            <span class="car-price">₹6000 <small>per day</small></span>
+          </div>
+          <div class="car-features">
+            <span><i class="fas fa-cogs"></i>No Automatic</span>
+            <span><i class="fas fa-gas-pump"></i> PB 95</span>
+            <span><i class="fas fa-snowflake"></i> Air Conditioner</span>
+          </div>
+          <button class="btn-details">View Details</button>
+        </div>
+       <div class="car-card" style="background-image: url('images/pickup.jfif');">
+          <div class="car-info">
+            <h3>Porsche</h3>
+            <span class="car-type">PICKUP</span>
+            <span class="car-price">₹4000 <small>per day</small></span>
+          </div>
+          <div class="car-features">
+            <span><i class="fas fa-cogs"></i>No Automatic</span>
+            <span><i class="fas fa-gas-pump"></i> PB 95</span>
+            <span><i class="fas fa-snowflake"></i> Air Conditioner</span>
+          </div>
+          <button class="btn-details">View Details</button>
+        </div>
+        <div class="car-card" style="background-image: url('images/sedan-2.jfif');">
+          <div class="car-info">
+            <h3>Toyota Camry</h3>
+            <span class="car-type">SEDAN</span>
+            <span class="car-price">₹7000 <small>per day</small></span>
+          </div>
+          <div class="car-features">
+            <span><i class="fas fa-cogs"></i>No Automatic</span>
+            <span><i class="fas fa-gas-pump"></i> PB 95</span>
+            <span><i class="fas fa-snowflake"></i> Air Conditioner</span>
+          </div>
+          <button class="btn-details">View Details</button>
+        </div>
+      </div>
+
+    </section>
+    <section class="facts-section">
+      <div class="facts-container">
+        <h2>Facts In Numbers</h2>
+        <p>Happy Customers
+          Trusted by travelers across the city.</p>
+
+        <div class="facts-grid">
+          <div class="fact-card">
+            <div class="fact-icon"><i class="fas fa-car"></i></div>
+            <h3>540+</h3>
+            <span>Cars</span>
+          </div>
+          <div class="fact-card">
+            <div class="fact-icon"><i class="fas fa-user"></i></div>
+            <h3>20k+</h3>
+            <span>Customers</span>
+          </div>
+          <div class="fact-card">
+            <div class="fact-icon"><i class="fas fa-calendar-alt"></i></div>
+            <h3>25+</h3>
+            <span>Years</span>
+          </div>
+          <div class="fact-card">
+            <div class="fact-icon"><i class="fas fa-tachometer-alt"></i></div>
+            <h3>20m+</h3>
+            <span>Miles</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Enjoy Every Mile Section -->
+    <section class="enjoy-section">
+      <div class="enjoy-content">
+        <h2>Enjoy every mile with adorable companionship.</h2>
+        <p>Drive with ease in modern, well-maintained cars — designed for smooth journeys and lasting memories.</p>
+        <div class="search-box">
+          <input type="text" placeholder="City">
+          <button>Search</button>
+        </div>
+      </div>
+    </section>
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo + About -->
+    <div class="footer-column">
+     <div class="logo">
+  <img src="images/logo.jfif" alt="KeyGo Logo" class="logo-img">
+  <span>KeyGo</span>
+</div>
+
+      <p>Your trusted car rental service, providing comfort, safety, and affordability.</p>
+      <div class="footer-social">
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-linkedin-in"></i>
+      </div>
+
+      <!-- App Download Buttons -->
+      <div class="footer-apps">
+        <a href="https://play.google.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play"></a>
+        <a href="https://www.apple.com/in/app-store/"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store"></a>
+      </div>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-column">
+      <h4>Contact Us</h4>
+      <div class="footer-info">
+        <i class="fas fa-envelope"></i>
+        <p>support@keygo.com</p>
+      </div>
+      <div class="footer-info">
+        <i class="fas fa-phone"></i>
+        <p>+91 9989895589</p>
+      </div>
+      <div class="footer-info">
+        <i class="fas fa-map-marker-alt"></i>
+        <p>India</p>
+      </div>
+    </div>
+
+    <!-- Useful Links -->
+    <div class="footer-column">
+      <h4>Useful Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="vehicles.html">Vehicels</a></li>
+        <li><a href="details.html">Details</a></li>
+      </ul>
+    </div>
+
+    <!-- Vehicles Section -->
+    <div class="footer-column">
+      <h4>Vehicles</h4>
+      <ul>
+        <li><a href="vehicles.html">Sedan Cars</a></li>
+        <li><a href="vehicles.html">Sports Cars</a></li>
+        <li><a href="vehicles.html">Luxury Cars</a></li>
+        <li><a href="vehicles.html">Pick Up Cars</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Extra Section Below -->
+  <div class="footer-extra">
+    <h4>Subscribe to Our Newsletter</h4>
+    <form class="footer-form">
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    © 2025 KeyGo. All Rights Reserved. By Shubham & Parth
+  </div>
+</footer>
+</section>
+<div class="overlay"></div>
+<script src="hamburger.js" defer></script>
+
+<!-- Dynamic Form Script -->
+<script>
+  // Car Type → Car Name dynamic script
+  const carOptions = {
+    "Luxury": ["Rolls - Royce Phantom", "Mercedes AMG GT C", "Audi R8", "G- Wagon"],
+    "Sports": ["McLaren 720s", "Porsche 911 GT3", "Polo GT", "BMW M5"],
+    "SUV": ["Hyundai Venue", "Chevrolet Suburban", "Nissan Rogue", "Mahindra Scorpio Black N", "G- Wagon"],
+    "Sedan": ["Toyota Camry", "Hyundai Elantra", "Ford"],
+    "Pick Up": ["Hilux Revo", "Toyoto Hilux", "Ford F-150 Raptor"]
+  };
+
+  const carTypeSelect = document.getElementById("car_type");
+  const carNameSelect = document.getElementById("car_name");
+
+  carTypeSelect.addEventListener("change", function () {
+    const selectedType = this.value;
+    carNameSelect.innerHTML = '<option value="">-- Select Car Name --</option>';
+    if (selectedType && carOptions[selectedType]) {
+      carOptions[selectedType].forEach(car => {
+        const option = document.createElement("option");
+        option.value = car;
+        option.textContent = car;
+        carNameSelect.appendChild(option);
+      });
+    }
+  });
+</script>
+
+</body>
+</html>
